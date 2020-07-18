@@ -10,7 +10,7 @@
 
 ## 目录
 
-- [Spring Cloud、Spring Cloud Alibaba与Dubbo](./Spring Cloud、Spring Cloud Alibaba与Dubbo.md)
+- [Spring Cloud、Spring Cloud Alibaba与Dubbo](https://github.com/raymond-zhao/cat-mall/wiki/Spring-Cloud%E3%80%81Spring-Cloud-Alibaba%E4%B8%8EDubbo)
   - 为什么使用Spring Cloud / Spring Cloud Alibaba？
   - Spring Cloud 与 Spring Cloud Alibaba 组件在项目中的具体使用
 - [ElasticSearch]()
