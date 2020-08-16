@@ -6,6 +6,10 @@ Tomcat 是应用服务器 Application Server，通常作为 JSP/Servlet 程序�
 
 Nginx 是 HTTP Server，关心的是 HTTP 协议层面的传输与访问，所以在 Nginx 中可以看到代理，负载均衡等功能。客户端通过 HTTP Server 访问服务器上。
 
+## Nginx 模块
+
+![Nginx 模块](https://tva1.sinaimg.cn/large/007S8ZIlly1ghspg6hng4j30ts0f7aiz.jpg)
+
 ## 反向代理
 
 其实所有的代理都是充当着中间代理人的角色，问题就在于，中间人代表的到底是谁的利益。在请求的过程中涉及三个角色，客户端(Client)、代理服务器(Proxy)、服务器(Server)。Proxy 在夹缝中生存，必须倒向一方才行。
@@ -180,3 +184,8 @@ Google 的 Guava 包中的 RateLimiter 类就是令牌桶算法的解决方案�
 ## Nginx 的事件处理机制
 
 [nginx基于epoll模型事件驱动流程详解](https://my.oschina.net/zhangxufeng/blog/3158026)
+
+## 扩展阅读
+
+> [Nginx 从入门到实践，万字详解！](https://mp.weixin.qq.com/s/hafErlto-1N6ypYfOVIGBQ)
+
