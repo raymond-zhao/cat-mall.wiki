@@ -86,8 +86,9 @@ public class MallSessionConfig {
   - 创建的时候，自动从容器中获取`SessionRepository`
   - 原始的`request`被包装成`SessionRepositoryRequestWrapper`
   - 原始的`response`被包装成`SessionRepositoryResponseWrapper`
-  - 以后再获取`Session`，使用`wrappedRequest.getSession()`从`SessionRepository`中获取，而不用从`HttpServletRequest.getSession()`获取
+  - 以后再获取`Session`，使用`wrappedRequest.getSession()`从`SessionRepository`中获取(从`Redis`中获取)，而不用从`HttpServletRequest.getSession()`获取
   - 使用了装饰者`Decorator`模式
+- 使用`Spring Session`时，`Redis`中存储的`Session`有默认时间，但是如果页面有活动的话也会自动续期。
 
 ```java
 // 1. 查看入口注解
