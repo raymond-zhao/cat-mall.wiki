@@ -6,12 +6,12 @@
 
 ![Session工作原理](https://tva1.sinaimg.cn/large/007S8ZIlly1ghsxy2b1vxj30ly0alt9n.jpg)
 
-### Session共享问题
+### Session 共享问题
 
-- 同一个服务，复制多份，Session不同步；
+- 同一个服务，复制多份，Session 不同步；
 - 不同服务，Session不共享。
 
-### 负载均衡后Session共享解决方案
+### 负载均衡后 Session 共享解决方案
 
 - Session复制
 
@@ -29,13 +29,13 @@
 
 ![统一存储](https://tva1.sinaimg.cn/large/007S8ZIlly1ghtpq9fucmj30si0bhady.jpg)
 
-> 本系统 Session 共享解决方案：利用 Redis 统一存储，当以后Session数据量较大的时候可以选择扩充Redis集群，主从、哨兵等。另外，由于 Redis 是纯内存操作，速度极快。
+> 本系统 Session 共享解决方案：利用 Redis 统一存储，当以后 Session 数据量较大的时候可以选择扩充 Redis 集群，主从、哨兵等。另外，由于 Redis 是纯内存操作，速度极快。
 
 ### Spring Session核心原理
 
-- 第一次使用Session，浏览器将会保存相应信息 JSESSIONID 这个Cookie
-- 以后浏览器访问网站时将会带上这个网站的Cookie
-- 在子域时进行作用域放大，同时 JSON 序列化对象存储到 Redis
+- 第一次使用 Session，浏览器将会保存相应信息 JSESSIONID 这个 Cookie；
+- 以后浏览器访问网站时将会带上这个网站的 Cookie；
+- 在子域时进行作用域放大，同时 JSON 序列化对象存储到 Redis；
 
 **导入依赖**
 
